@@ -1,0 +1,73 @@
+/* Hallmark · theme: custom · idea: "Architectural corporate editorial in deep navy and warm stone with symmetric LTR/RTL rhythm" · vibe: "restrained Middle Eastern corporate editorial" · paper: #FAFAF7 · ink: #202A32 · accent: #142C45 · secondary: #267D78 · faces: Inter, IBM Plex Sans Arabic · hero: asymmetrical editorial split with architectural glass facade · nav: compact single-row with logical RTL flip and language switch · footer: compact architectural mast with photo credit · imagery: photographs, library 1 · posture: Restrained · axes: light/grotesk/cool */
+/* Hallmark · pre-emit critique: P4 H5 E5 S4 R5 V4 · weakest: S, generic service descriptions required an architectural visual anchor and transparent demo enquiry flow */
+/* Hallmark · waive 1 · Inter and IBM Plex Sans Arabic declared in tokens · client brief requires Inter and IBM Plex Sans Arabic for bilingual corporate identity */
+
+:root {
+  /* Palette — Middle Eastern contemporary corporate */
+  --color-paper: #FAFAF7;
+  --color-paper-2: #F0F2F0;
+  --color-paper-3: #E6E9E6;
+  --color-ink: #202A32;
+  --color-ink-2: #4A555E;
+  --color-muted: #5C6770;
+  --color-primary: #142C45;
+  --color-primary-hover: #0E2135;
+  --color-primary-ink: #FAFAF7;
+  --color-accent: #267D78;
+  --color-accent-hover: #1E6662;
+  --color-accent-ink: #FAFAF7;
+  --color-focus: #267D78;
+  --color-focus-on-dark: #FAFAF7;
+  --color-rule: #D6DBD7;
+  --color-rule-strong: #B9C1BB;
+  --color-field-border: #748089;
+  --color-error: #A62626;
+  --color-error-surface: #FDF4F4;
+  --color-success: #1D6854;
+  --color-success-surface: #F2F8F6;
+
+  /* Typography */
+  --font-en: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-ar: var(--font-ibm-plex-arabic), system-ui, -apple-system, sans-serif;
+  --font-body: var(--font-ar);
+  --font-display: var(--font-ar);
+
+  /* Type scale */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-title: 1.375rem;
+  --text-section: clamp(1.875rem, 3.2vw, 2.625rem);
+  --text-display: clamp(2.375rem, 4.4vw, 3.625rem);
+
+  /* Spacing scale */
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 128px;
+
+  /* Layout & Radii */
+  --container-max: 1320px;
+  --gutter: clamp(16px, 4vw, 48px);
+  --radius-sharp: 2px;
+  --radius-card: 4px;
+  --radius-control: 4px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-micro: 120ms;
+  --dur-short: 200ms;
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-sticky-nav: 300;
+  --z-modal: 400;
+  --z-floating: 450;
+}
